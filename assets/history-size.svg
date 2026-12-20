@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="154" viewBox="0 0 840 154" role="img" aria-labelledby="title description">
+  <title id="title">Lingza study history, a five-year simulation</title>
+  <desc id="description">One simulated learner's JSON history went from 24.9 MB to 5.3 MB after packing repeated fields into arrays. A 16 MiB API write limit is marked for comparison.</desc>
+  <rect x="1" y="1" width="838" height="152" rx="12" fill="#102639"/>
+  <g font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">
+    <text x="24" y="31" font-size="15" font-weight="600" fill="#ddf1f8">Lingza  /  One learner  /  1,825 simulated days</text>
+    <g fill="#e1edf8" font-size="16">
+      <text x="24" y="74">Original JSON</text>
+      <text x="24" y="119">Packed JSON</text>
+    </g>
+    <g fill="#254256">
+      <rect x="160" y="57" width="555" height="21" rx="4"/>
+      <rect x="160" y="102" width="555" height="21" rx="4"/>
+    </g>
+    <rect x="160" y="57" width="555" height="21" fill="#8fbbdd" rx="4"/>
+    <rect x="160" y="102" width="118.13" height="21" fill="#50dec1" rx="4"/>
+    <path d="M534 41V136" stroke="#fddc98" stroke-width="2" stroke-dasharray="4 4"/>
+    <text x="534" y="31" font-size="15" fill="#fddc98">16 MiB write limit</text>
+    <g font-weight="600" text-anchor="end" font-size="18">
+      <text x="815" y="74" fill="#edf8ff">24.9 MB</text>
+      <text x="815" y="119" fill="#50dec1">5.3 MB</text>
+    </g>
+  </g>
+</svg>
